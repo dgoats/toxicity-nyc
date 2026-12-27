@@ -2,7 +2,7 @@
 
 A research based public artwork by Dylan Gauthier / [floatingstudio.xyz](https://floatingstudio.xyz/).
 
-An archive of contaminated and hazardous sites across the five boroughs: an interactive map with contamination, resistance and remediation views, and a page of citations by site.
+An atlas of contaminated and hazardous sites across the five boroughs: an interactive map with contamination, resistance and remediation views, and a page of citations by site.
 
 - `index.html`: the map
 - `sources.html`: the citations page

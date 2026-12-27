@@ -36,6 +36,7 @@ header p{margin:8px 0 0;font:14px/1.45 "IBM Plex Mono",monospace;color:#dcdccf}
 #zoom{position:absolute;right:14px;top:calc(14px + env(safe-area-inset-top));display:grid;gap:6px}
 #zoom #info{font:italic 600 18px "IBM Plex Serif",serif}
 #credits{position:absolute;right:66px;top:calc(14px + env(safe-area-inset-top) + 150px);width:min(300px,calc(100% - 90px));background:var(--panel);border:1px solid var(--edge);border-radius:10px;padding:4px 14px;font-size:13px;line-height:1.45;color:var(--sub);z-index:4;box-shadow:0 8px 24px #0008}
+#credits{max-height:calc(100% - 174px - env(safe-area-inset-top));overflow-y:auto}
 #credits p{margin:10px 0}
 #credits b{color:var(--ink);font-weight:600}
 #credits a{color:var(--line)}
@@ -151,7 +152,7 @@ aside .intro p{margin:0 0 10px;color:var(--sub);font-size:15px}
   <svg id="map" role="img" aria-label="Map of contaminated sites in New York City"></svg>
   <header>
    <h1>ToxiCITY/NYC</h1>
-   <p>An archive of contaminated and hazardous sites across the five boroughs</p>
+   <p>An atlas of contaminated and hazardous sites across the five boroughs</p>
    <div id="lens" role="group" aria-label="Map lens">
     <button id="lensTox" aria-pressed="true">Contamination</button>
     <button id="lensEj" aria-pressed="false">Resistance</button>
@@ -162,6 +163,7 @@ aside .intro p{margin:0 0 10px;color:var(--sub);font-size:15px}
   <div id="credits" role="dialog" aria-label="Credits" hidden>
    <p><b>Design and research</b><br>Dylan Gauthier / <a href="https://floatingstudio.xyz" target="_blank" rel="noopener">floatingstudio.xyz</a> (2026/7)</p>
    <p>All sources are credited on the <a href="sources.html">citations page</a>.</p>
+   <p>Last updated: December 26, 2026</p>
    <p><b>Type</b><br>Rubik Glitch by NaN and Luke Prowse, based on Rubik by Hubert &amp; Fischer. IBM Plex by Mike Abbink with Bold Monday. Both under the <a href="https://openfontlicense.org" target="_blank" rel="noopener">SIL Open Font License 1.1</a>.</p>
    <p><b>License</b><br>Map, text and design: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> (Attribution-NonCommercial-ShareAlike). Quoted passages and cited sources belong to their authors.</p>
   </div>
