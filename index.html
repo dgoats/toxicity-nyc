@@ -183,12 +183,12 @@ aside .intro p{margin:0 0 10px;color:var(--sub);font-size:15px}
   <div id="key"></div>
   <div id="tip" role="status"></div>
  </div>
- <section id="inv" aria-label="Cleanup and remediation">
-  <button id="invtog" aria-expanded="true" aria-controls="invbody" aria-label="Hide cleanup and remediation tools"><b></b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>
+ <section id="inv" aria-label="Cleanup and Remediation Toolkit">
+  <button id="invtog" aria-expanded="true" aria-controls="invbody" aria-label="Hide the Cleanup and Remediation Toolkit"><b></b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>
   <div id="invbody"><div id="invpad">
-  <div class="hd"><b>Cleanup and Remediation</b><span id="invnote">Cleanup and remediation of these sites may make use of the following techniques, tools, and strategies.</span></div>
+  <div class="hd"><b>Cleanup and Remediation Toolkit</b><span id="invnote">Cleanup and remediation of these sites may make use of the following techniques, tools, and strategies.</span></div>
   <div id="tools"></div>
-  <p id="rtkey">RT = Remediation Techniques</p>
+  <p id="rtkey">RT = Remediation Tools</p>
   </div></div>
  </section>
  <aside id="side">
@@ -488,7 +488,7 @@ const ro=new ResizeObserver(()=>{ const r=svg.getBoundingClientRect(); if(!r.wid
 // slide the tool box away and back; a chosen tool stays on, named beside the arrow
 function invLabel(){ const shut=$('inv').classList.contains('shut'), b=$('invtog'), k=toolSel?`RT.${String(Object.keys(TOOLS).indexOf(toolSel)+1).padStart(2,'0')} ${TOOLS[toolSel].n}`:'';
  b.classList.toggle('on',!!k); b.querySelector('b').textContent=k; b.setAttribute('aria-expanded',!shut);
- b.setAttribute('aria-label',(shut?'Show':'Hide')+' cleanup and remediation tools'+(shut&&k?`, ${k} selected`:'')); }
+ b.setAttribute('aria-label',(shut?'Show':'Hide')+' the Cleanup and Remediation Toolkit'+(shut&&k?`, ${k} selected`:'')); }
 $('invtog').onclick=()=>{ const inv=$('inv'), body=$('invbody'), shut=!inv.classList.contains('shut'), h=$('invpad').offsetHeight;
  body.style.height=(shut?h:0)+'px'; body.offsetHeight; inv.classList.toggle('shut',shut); body.style.height=shut?'0px':h+'px'; invLabel();
  clearTimeout(body.t); body.t=setTimeout(()=>{ if(!inv.classList.contains('shut')) body.style.height=''; },350); };
