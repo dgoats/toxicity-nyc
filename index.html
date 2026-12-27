@@ -168,7 +168,7 @@ aside .intro p{margin:0 0 10px;color:var(--sub);font-size:15px}
   <div id="tip" role="status"></div>
  </div>
  <section id="inv" aria-label="Cleanup and remediation">
-  <div class="hd"><b>Cleanup and Remediation</b><span id="invnote">Cleanup and remediation of these sites may employ the following methods. RT = Remediation Technique.</span></div>
+  <div class="hd"><b>Cleanup and Remediation</b><span id="invnote">Cleanup and remediation of these sites may employ the following methods, tools, and strategies. We refer to them generally here as RT = Remediation Techniques.</span></div>
   <div id="tools"></div>
  </section>
  <aside id="side">
@@ -274,11 +274,11 @@ const CAMPS=[
 const INTROS={
  tox:`<h2>What lies beneath…</h2>
  <p>New York's toxic legacy follows on its history of manufacturing, its working waterfront, and its emergence as an industrial and economic powerhouse. Starting in the 1850s, oil refineries and coal-gas plants lined Newtown Creek and the Gowanus. Landfills were pushed into the marshes at the city's edges, from Pelham Bay to Fresh Kills. Radioactive remnants emerge across a spectrum of industrial practices beginning before the atomic age and running into and beyond our present time. The map marks thorium at Wolff-Alport, radium in fill at Great Kills and Dead Horse Bay, and uranium in warehouses in Chelsea and on Staten Island.</p>
- <p>What we know about this contamination had to be uncovered. Superfund listings, lawsuits and rezonings have brought these buried histories into daylight. Elsewhere it stays hidden. Inland industrial zones such as Maspeth, many still working, are usually tested only parcel by parcel, when a lot is sold or rebuilt. Much of what lies under them is still unknown.</p>
- <p>Not every hazard is buried. Diesel trucks and trains are a more everyday source of toxic pollution, and truck exhaust is heaviest in the city's poorer neighborhoods. Residents are organizing against it, as they are against pipelines and polluting power plants.</p>
+ <p>What we know about this contamination had to be uncovered. Superfund listings, lawsuits and rezonings have brought these buried histories into daylight. Inland industrial zones such as Maspeth, many still working, are usually tested only parcel by parcel, when a lot is sold or rebuilt. Much of what lies under them is still unknown, and not every hazard is buried; diesel trucks and trains are an everyday source of toxic pollution, and exhaust is heaviest in the city's poorer neighborhoods.</p>
  <p class="cta">Tap a site to read about its history and ongoing remediation.</p>`,
  fix:`<h2>Ongoing and planned remediation</h2>
  <p>Cleanup runs through a handful of programs: EPA's Superfund, federal corrective action for facilities still operating, New York State's Superfund, Brownfield and Voluntary Cleanup programs, and the Department of Energy's program for atomic-era sites. A Superfund listing doesn't necessarily mark the worst sites. It is often a sign of complex relationships of responsibility, with many past owners and polluters to answer for the damage.</p>
+ <p>Remediation isn't only technical. Organizing and activism are forms of remediation too, as are community visioning and advocacy for the health and wellbeing of a neighborhood.</p>
 `,
  ej:`<h2>Organizing against pollution</h2>
  <p>Residents across the city fought incinerators, sewage and sludge plants, waste transfer stations and power plants.</p>
@@ -490,7 +490,7 @@ $('tools').onclick=e=>{ const b=e.target.closest('button'); if(!b) return; const
  toolSel=toolSel===t?null:t;
  document.querySelectorAll('#tools button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===toolSel));
  const n=SITES.filter(s=>s.tools.includes(toolSel)).length+CAMPS.filter(q=>q.tools.includes(toolSel)).length;
- $('invnote').textContent=toolSel?`${TOOLS[t].n}: ${TOOLS[t].d}`:"Cleanup and remediation of these sites may employ the following methods. RT = Remediation Technique.";
+ $('invnote').textContent=toolSel?`${TOOLS[t].n}: ${TOOLS[t].d}`:"Cleanup and remediation of these sites may employ the following methods, tools, and strategies. We refer to them generally here as RT = Remediation Techniques.";
  if(toolSel&&lens==='tox') setLens('fix'); else drawSites(); };
 addEventListener('keydown',e=>{ if(e.key==='Escape'&&sel!==null) closeCard(); });
 
